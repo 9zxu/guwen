@@ -16,6 +16,8 @@ brew install --cask 9zxu/tap/guwen
 
 請從 [Releases](https://github.com/9zxu/guwen/releases) 下載 `Guwen-<版本>.dmg`，將 App 拖曳至「應用程式」。
 
+開啟若被系統阻擋，請至「系統設定 › 隱私權與安全性」選擇「強制打開」。
+
 ## Features
 
 - 瀏覽文獻清單，支援多選、刪除與重新命名
