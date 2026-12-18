@@ -38,6 +38,7 @@ struct AnnotationPanel: View {
                 list
             }
         }
+        .frame(maxHeight: .infinity, alignment: .top)
         .onChange(of: selection) { _, ids in
             if ids.count == 1, let id = ids.first, id != activeID,
                let annotation = annotations.first(where: { $0.id == id }) {
