@@ -98,7 +98,7 @@ def add_document(title, text):
         os.fsync(f.fileno())
     os.replace(tmp, os.path.join(documents_dir, f"{doc_id}.json"))
 
-    message = f"已新增《{title or '（無篇名）'}》，共 {len(text)} 字（id: {doc_id}）。"
+    message = f"已新增「{title or '（無篇名）'}」，共 {len(text)} 字（id: {doc_id}）。"
     if duplicate:
         message += "\n注意：書庫中已有同名文獻。"
     return message
