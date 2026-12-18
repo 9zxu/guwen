@@ -22,6 +22,7 @@
 		98B23C51373410929DD2F0C9 /* TitlePreviewLayout.swift in Sources */ = {isa = PBXBuildFile; fileRef = A878B3EBD824FDB878AE5724 /* TitlePreviewLayout.swift */; };
 		9E5F85DEAD5C1ACFAFA991CC /* daodejing.txt in Resources */ = {isa = PBXBuildFile; fileRef = 6820B600CB4B5A122FCCBA0E /* daodejing.txt */; };
 		ADB2FBABD5BBAC069995F531 /* ReaderTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 94C811F999FFF49F031D487A /* ReaderTheme.swift */; };
+		B79296B7DCFAF0DF48C18203 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 566F14D6CB155B33924AE0EA /* Assets.xcassets */; };
 		BC983F7229CFEDF65BF68CF1 /* Annotation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 828D00BFD0D1686C04A66328 /* Annotation.swift */; };
 		CC4643233BC0CBE4E30D380F /* TextImporter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6C086B69B638091AA406DA76 /* TextImporter.swift */; };
 		D429AE04A0AD141C6C133D39 /* ReaderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 921904FC8646625C5D7519A5 /* ReaderView.swift */; };
@@ -39,6 +40,7 @@
 		2E8AA6BC0D6A9633BEA444BA /* Guwen.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Guwen.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		42C7FC335ADBDEC01F062E99 /* AppSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppSettings.swift; sourceTree = "<group>"; };
 		539627DDE6A24B7D2A2A104F /* QuickAnnotationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuickAnnotationView.swift; sourceTree = "<group>"; };
+		566F14D6CB155B33924AE0EA /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		5F48B38C56F30358A15A1594 /* SampleLibrary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SampleLibrary.swift; sourceTree = "<group>"; };
 		65B7D80CE04A930278D58DAB /* AnnotationCategory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnnotationCategory.swift; sourceTree = "<group>"; };
 		6820B600CB4B5A122FCCBA0E /* daodejing.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = daodejing.txt; sourceTree = "<group>"; };
@@ -112,6 +114,7 @@
 		9457DDAEE707179AF33A3349 /* Resources */ = {
 			isa = PBXGroup;
 			children = (
+				566F14D6CB155B33924AE0EA /* Assets.xcassets */,
 				DD775199076B0503CEEEABDF /* Samples */,
 			);
 			path = Resources;
@@ -245,6 +248,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				B79296B7DCFAF0DF48C18203 /* Assets.xcassets in Resources */,
 				9E5F85DEAD5C1ACFAFA991CC /* daodejing.txt in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
