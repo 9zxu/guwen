@@ -14,7 +14,7 @@ brew install --cask 9zxu/tap/guwen
 
 ### DMG
 
-請從 [Releases](https://github.com/9zxu/guwen/releases) 下載 `Guwen-<版本>.dmg`，將 App 拖曳至「應用程式」。
+請從 [Releases](https://github.com/9zxu/guwen/releases) 下載 `.dmg` 檔後，拖曳至「應用程式」。
 
 開啟若被系統阻擋，請至「系統設定 › 隱私權與安全性」選擇「強制打開」。
 
