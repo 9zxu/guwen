@@ -1,0 +1,28 @@
+name: Guwen
+options:
+  bundleIdPrefix: app.guwen
+  deploymentTarget:
+    macOS: "14.0"
+  createIntermediateGroups: true
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    MARKETING_VERSION: "0.1.0"
+    CURRENT_PROJECT_VERSION: "1"
+targets:
+  Guwen:
+    type: application
+    platform: macOS
+    sources:
+      - path: Guwen
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: app.guwen.Guwen
+        PRODUCT_NAME: Guwen
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: 古文筆記
+        INFOPLIST_KEY_LSApplicationCategoryType: public.app-category.education
+        CODE_SIGN_IDENTITY: "-"
+        CODE_SIGN_STYLE: Manual
+        ENABLE_HARDENED_RUNTIME: NO
+        DEVELOPMENT_LANGUAGE: zh-Hant
