@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "guwen": {
+      "command": "python3",
+      "args": ["mcp/server.py"]
+    }
+  }
+}
